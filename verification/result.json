@@ -1,0 +1,26 @@
+{
+  "role": "Circuvent AppSec Intern",
+  "project": "dependency-delta-gate",
+  "tests_passed": 8,
+  "scenarios": {
+    "demo": {
+      "fixture_sha256": "cdec26d5567f7d1f40bd6da00e55d53fefed819ec4468379463ff037ed4c19cd",
+      "output_sha256": "b44319f1acc6d17b4ceb81bb6c98e3250f1485de5eb1e1e959b35b70b48a6de7",
+      "repeat_runs_identical": true,
+      "top_level_output": [
+        "changes",
+        "decision",
+        "resolved"
+      ]
+    },
+    "extended": {
+      "fixture_sha256": "265daba61a870ac613e907ddf7887f52fb2e5464c4cc02caf1f3493609d3ae48",
+      "output_sha256": "0839a3bf0b6c911033be51750829c5c1541bb9847b5dcaaf8284072181566c53",
+      "repeat_runs_identical": true,
+      "top_level_output": [
+        "decision",
+        "decision_trace"
+      ]
+    }
+  }
+}

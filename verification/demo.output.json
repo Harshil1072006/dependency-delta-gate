@@ -1,0 +1,20 @@
+{
+  "changes": [
+    {
+      "advisory": "LAB-2",
+      "blocks": false,
+      "exception": "none",
+      "package": "demo-ui",
+      "status": "new"
+    },
+    {
+      "advisory": "LAB-1",
+      "blocks": true,
+      "exception": "expired",
+      "package": "demo-util",
+      "status": "raised"
+    }
+  ],
+  "decision": "block",
+  "resolved": []
+}

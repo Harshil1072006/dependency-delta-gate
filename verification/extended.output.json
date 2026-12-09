@@ -1,0 +1,21 @@
+{
+  "decision": "block",
+  "decision_trace": [
+    {
+      "advisory": "LAB-2",
+      "decision": "block",
+      "exception_state": "severity_outside_approval",
+      "exception_ticket": "T-02",
+      "package": "demo-ui",
+      "reason": "high_risk_without_applicable_exception"
+    },
+    {
+      "advisory": "LAB-1",
+      "decision": "allow",
+      "exception_state": "valid",
+      "exception_ticket": "T-01",
+      "package": "demo-util",
+      "reason": "approved_exception"
+    }
+  ]
+}

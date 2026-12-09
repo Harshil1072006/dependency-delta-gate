@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-12-09",
+  "previous": [
+    {
+      "package": "demo-util",
+      "advisory": "LAB-1",
+      "severity": "high"
+    }
+  ],
+  "current": [
+    {
+      "package": "demo-util",
+      "advisory": "LAB-1",
+      "severity": "high"
+    },
+    {
+      "package": "demo-ui",
+      "advisory": "LAB-2",
+      "severity": "critical"
+    }
+  ],
+  "exceptions": [
+    {
+      "package": "demo-util",
+      "advisory": "LAB-1",
+      "ticket": "T-01",
+      "requested_by": "dev",
+      "approved_by": "security",
+      "signed_on": "2026-12-01",
+      "expires": "2026-12-20",
+      "maximum_severity": "high"
+    },
+    {
+      "package": "demo-ui",
+      "advisory": "LAB-2",
+      "ticket": "T-02",
+      "requested_by": "dev",
+      "approved_by": "security",
+      "signed_on": "2026-12-01",
+      "expires": "2026-12-20",
+      "maximum_severity": "high"
+    }
+  ],
+  "release_policy": {
+    "block_from": "high",
+    "max_waiver_days": 30,
+    "block_existing": true
+  }
+}
